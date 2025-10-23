@@ -1,0 +1,25 @@
+<h2>All Tasks</h2>
+
+<div>
+  <label>Filter:</label>
+  <select [(ngModel)]="filterStatus">
+    <option value="">All</option>
+    <option>Pending</option>
+    <option>In Progress</option>
+    <option>Completed</option>
+  </select>
+
+  <label>Sort:</label>
+  <select [(ngModel)]="sortOrder">
+    <option value="">None</option>
+    <option value="asc">Due Date ↑</option>
+    <option value="desc">Due Date ↓</option>
+  </select>
+</div>
+
+<app-task-form (save)="addTask($event)"></app-task-form>
+
+<div *ngFor="let task of filteredTasks">
+  <app-task-card [task]="task"></app-task-card>
+  <button (click)="deleteTask(task.id)">Delete</button>
+</div>

@@ -1,0 +1,23 @@
+.task-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    background: white;
+}
+
+.task-card.pending {
+    border-left: 4px solid orange;
+}
+
+.task-card.inprogress {
+    border-left: 4px solid blue;
+}
+
+.task-card.completed {
+    border-left: 4px solid green;
+}
+
+.actions button {
+    margin-right: 8px;
+}

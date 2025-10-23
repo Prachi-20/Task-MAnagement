@@ -1,0 +1,17 @@
+<form (ngSubmit)="submitForm()" #form="ngForm">
+    <label>Title:</label>
+    <input [(ngModel)]="task.title" name="title" required />
+    <label>Description:</label>
+    <textarea [(ngModel)]="task.description" name="description"></textarea>
+
+    <label>Status:</label>
+    <select [(ngModel)]="task.status" name="status">
+        <option>Pending</option>
+        <option>In Progress</option>
+        <option>Completed</option>
+    </select>
+
+    <label>Due Date:</label>
+    <input type="date" [(ngModel)]="task.dueDate" name="dueDate" required />
+    <button type="submit">Save Task</button>
+</form>
